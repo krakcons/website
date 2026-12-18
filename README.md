@@ -111,7 +111,7 @@ Operational notes:
 
 GitHub Actions in `.github/workflows/production-build.yml` uses the same shared
 build-and-deploy helper as the KrakStack template:
-`krakcons/krakstack/.github/workflows/project-deploy.yml@main`.
+`krakstack/krakstack-registry/.github/workflows/project-deploy.yml@main`.
 Pushes to `main` build the PostgreSQL/S3 Docker image and publish:
 
 - `ghcr.io/krakcons/website:latest`
