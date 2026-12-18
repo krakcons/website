@@ -131,7 +131,8 @@ projects.sort(
                     organizations.find(
                       (entry) => entry.data.title === project.data.organization,
                     );
-                  const productLogo = productLogoFiles[project.id];
+                  const productLogo =
+                    productLogoFiles[project.data.slug ?? project.id];
                   const logo = resolveLogo(
                     project.data.logo ??
                       organization?.data.logo ??
