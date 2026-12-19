@@ -18,14 +18,14 @@
     "format": "prettier --write src astro.config.mjs README.md"
   },
   "dependencies": {
-    "@astrojs/node": "^11.1.5",
+    "@astrojs/node": "^11.2.1",
     "@astrojs/react": "^6.0.5",
     "@aws-sdk/client-s3": "^3.1147.0",
     "@aws-sdk/s3-request-presigner": "^3.1147.0",
     "@emdash-cms/plugin-forms": "^0.2.9",
-    "astro": "^7.3.2",
-    "emdash": "^1.0.1",
-    "nodemailer": "^10.1.0",
+    "astro": "^7.5.2",
+    "emdash": "^1.8.0",
+    "nodemailer": "^10.6.8",
     "pg": "^8.23.1",
     "react": "19.2.4",
     "react-dom": "19.2.4"
@@ -34,5 +34,10 @@
     "@astrojs/check": "^0.9.10",
     "prettier": "^3.9.9",
     "prettier-plugin-astro": "^1.1.0"
+  },
+  "overrides": {
+    "svgo": {
+      "css-what": "^8.1.0"
+    }
   }
 }
